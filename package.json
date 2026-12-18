@@ -8,7 +8,7 @@
     "dev": "node connection.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.8",
+    "@whiskeysockets/baileys": "^7.2.4",
     "pino": "^8.16.2",
     "axios": "^1.7.2",
     "fs-extra": "^11.2.0",
